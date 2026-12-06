@@ -1,0 +1,16 @@
+# Secret key file: NEVER upload this
+.env
+
+# The project's private toolbox (recreated with: pip install -r code/requirements.txt)
+.venv/
+
+# Python's temporary files
+__pycache__/
+
+# Run-time files. The article meaning index IS shared, so evaluators don't spend their
+# key's daily embedding allowance rebuilding it.
+cache/*
+!cache/embeddings.npz
+
+# Temporary file used while output.csv is being rewritten
+*.tmp
